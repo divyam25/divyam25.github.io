@@ -1,243 +1,396 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
+<html lang="en-us"><head>
+  <title>DivineGeek</title>
 
-<html>
-	<head>
-	<meta name="generator" content="Hugo 0.47.1" />
-		<title>DivineGeek</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		
-		<link rel="stylesheet" href="/css/main.css" />
-		<link rel="icon" type="image/gif/png" href="/img/avatar.png" style = "border-radius : 50%" />
-		
-		
-	</head>
-	<body>
+<meta name="theme-color" content="" />
+<meta charset="utf-8" />
+<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+<meta name="description" content="Website title" />
+<meta name="author" content="Darshan Baral" />
+<meta name="generator" content="aafu theme by Darshan in Hugo 0.62.2" />
 
-		
-			<div id="header">
+  <link
+    rel="stylesheet"
+    href="/css/bootstrap/bootstrap.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://use.fontawesome.com/releases/v5.5.0/css/all.css"
+    integrity="sha384-B4dIYHKNBt8Bc12p+WXckhzcICo0wtJAoU8YZTY5qE0Id1GSseTk6S+L3BlXeVIU"
+    crossorigin="anonymous"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css"
+  />
+  <link
+    rel="stylesheet"
+    href="//fonts.googleapis.com/css?family=Didact+Gothic%7CRoboto:400%7CRoboto+Mono"
+  />
 
-				<div class="top">
+  <link
+    id="color-CSS"
+    rel="stylesheet"
+    href="/css/aafu_light.css"
+    type="text/css"
+  />
+  <link rel="stylesheet" href="/css/aafu.css" />
 
-					
-						<div id="logo">
-							<span class="image avatar48"><img src="img/avatar.jpg" alt="" /></span>
-							<h1 id="title">Divyam Srivastava</h1>
-							<p>AI/Deep Learning Enthusiast</p> <br>
-							<p align="center">~Core Member~<br> Computer Vision & Machine Learning Lab, NIT Surat</p>
-						</div>
+  <script>
+    var themeColor = document.querySelector("meta[name=theme-color]");
+    window.onload = function() {
+      themeColor.content = getComputedStyle(document.body)["background-color"];
+      let defaultActivePanel = document.querySelector(".accordion.active")
+        .nextElementSibling;
+      defaultActivePanel.style.maxHeight =
+        defaultActivePanel.scrollHeight + "px";
+    };
+    window.onresize = function() {
+      document.querySelector(".active").nextElementSibling.style.maxHeight =
+        document.querySelector(".active").nextElementSibling.scrollHeight +
+        "px";
+    };
+  </script>
+</head>
+<body class="container" style="max-width: 1400px;">
+<div class="ml-auto mr-auto row row-eq-height rounded">
+  <div class="col-md-5 text-center p-2 mt-3">
+    <div class="profile-area rounded text-center position-relative">
+      
+<div class="toggleSwitchContainer" style="width: 45px; height: 45px;">
+  <i
+    class="fas fa-toggle-on zoomlink"
+    id="toggle"
+    title="Toggle Theme"
+    onclick="toggleTheme(this)"
+  ></i>
+</div>
 
-					
-						<nav id="nav">
-							
-							<ul>
-								<li><a href="#top" id="top-link" class="skel-layers-ignoreHref"><span class="icon fa-home">Intro</span></a></li>
-								<li><a href="#portfolio" id="portfolio-link" class="skel-layers-ignoreHref"><span class="icon fa-th">Portfolio</span></a></li>
-								<li><a href="#about" id="about-link" class="skel-layers-ignoreHref"><span class="icon fa-user">About Me</span></a></li>
-								<li><a href="#contact" id="contact-link" class="skel-layers-ignoreHref"><span class="icon fa-envelope">Contact</span></a></li>
-							</ul>
-						</nav>
+<script>
+  const mainTheme =
+    "\/css\/aafu_light.css";
+  const altTheme =
+    "\/css\/aafu_pinkish.css";
+  const currentCSS = document.querySelector("#color-CSS");
+  function toggleTheme(elem) {
+    
+    
+    elem.classList.toggle("fa-toggle-off");
+    elem.classList.toggle("fa-toggle-on");
+    if (currentCSS.href.includes(mainTheme)) {
+      currentCSS.setAttribute("href", "." + altTheme);
+    } else {
+      currentCSS.setAttribute("href", "." + mainTheme);
+    }
+  }
 
-				</div>
-
-				<div class="bottom">
-
-					
-						<ul class="icons">
-              
-              <li><a href="https://www.linkedin.com/in/divyam-srivastava-648471160/" class="icon fa-linkedin"><span class="label">linkedin</span></a></li>
-              
-              <li><a href="https://twitter.com/DivyamSrivast19" class="icon fa-twitter"><span class="label">twitter</span></a></li>
-              
-              <li><a href="https://www.facebook.com/divyam.srivastava.1257" class="icon fa-facebook"><span class="label">facebook</span></a></li>
-              
-              <li><a href="https://github.com/divyam25" class="icon fa-github"><span class="label">github</span></a></li>
-              
-              <li><a href="mailto:divyam.divine32@gmail.com" class="icon fa-envelope"><span class="label">email</span></a></li>
-              
-              <li><a href="https://drive.google.com/open?id=1h9irdz16gfb5rFuNS9-frm3b-2eLExyP" class="icon fa-file pdf"><span class="label">Resume</span></a></li>
-              
-						</ul>
-
-				</div>
-
-			</div>
-
-		
-			<div id="main">
-
-				
-					<section id="top" class="one dark cover">
-						<div class="container">
-
-							<header>
-							<br/>
-								<h2 class="alt">Hi! I'm <strong> Divyam Srivastava </strong> <br />
-								Sophomore, <strong><a href="http://svnit.ac.in"> NIT-Surat </a></strong></h2>
-								
-							</header>
-
-							<footer>
-								<a href="https://divyam25.github.io/blog/" class="button scrolly">My Blog</a>
-							</footer>
-						</div>
-					</section>
-
-				
-					<section id="portfolio" class="two">
-						<div class="container">
-
-							<header>
-								<h2>Portfolio</h2>
-							</header>
-
-							<p>I got acquainted with AI/ML stuff in my very first year of undergrad life and ever since 
-							   December of 2017, I am undertaking various projects on Learning algorithms, Computer Vision,
-				               & NLP. So Far I have my experience with many data science libraries and have quite a good grip on 
-							   frameworks like <a href="https://keras.io/">Keras</a> and <a href = "https://pytorch.org/">PyTorch</a>. 
-							   <br><span style="font-weight:bold">Click on the links below to know more about my work.</span></p>
+  function changeThemeColor() {
+    themeColor.content = getComputedStyle(document.body)["background-color"];
+  }
+  const thisBody = document.body;
+  thisBody.addEventListener("webkitTransitionEnd", changeThemeColor);
+  thisBody.addEventListener("transitionend", changeThemeColor);
+</script>
 
 
-              <div class="row">
-                <div class="4u 12u$(mobile)">
-                   
-                  <article class="item">
-                    <a href="https://github.com/divyam25/NLP_for_Noobs" class="image fit"><img src="img/Sentiment-Analysis.jpg" alt="hello" /></a>
-                    <header>
-                      <h3>Twitter Sentiment Analysis <br/> (1-D ConvNets + Embedding Layer)</h3>
-                    </header>
-                  </article>
-                  
-                </div>
-				
-				<div class="4u 12u$(mobile)">
-                   
-                  <article class="item">
-                    <a href="https://github.com/divyam25/ConvNets-MNIST" class="image fit"><img src="img/mnist.png" alt="" /></a>
-                    <header>
-                      <h3>ConvNets MNIST<br/> (Recognising Handwritten Digits)</h3>
-                    </header>
-                  </article>
-                  
-                </div>
+      <div class="d-flex justify-content-center pt-2">
+  <div class="w-100 h-100">
+    <img
+      class="rounded rounded-circle mt-4"
+      src="/images/profile-pic.jpg"
+      alt="Darshan Baral"
+      style="width: 95%; max-width: 300px;"
+    />
+  </div>
+</div>
 
-                <div class="4u 12u$(mobile)">
-                   
-                  <article class="item">
-                    <a href="https://github.com/divyam25/DotSlash_Proj_2018" class="image fit"><img src="img/dotslash.jpg" alt="" /></a>
-                    <header>
-                      <h3>DotSlash Hackathon <br/> (Microsoft Azure API for speaker recognition)</h3>
-                    </header>
-                  </article>
-                  
-                </div>
+      <div class="p-2">
+        <h1 class="mb-0">Divyam Srivastava</h1>
+<h2 class="mb-0">Junior Undergrad</h2>
+<h3 class="mb-0">S. V. National Institute of Technology,Surat</h3>
+<div class="mt-2 d-flex flex-wrap justify-content-center">
+  
+  <div style="height:45px; width:45px;">
+    <a href="https://divyam25.github.io/blog/">
+      <i class="zoomlink mt-1 fab fa-blogger-b"></i>
+    </a>
+  </div>
+  
+  <div style="height:45px; width:45px;">
+    <a href="https://www.linkedin.com/in/divyam-srivastava-648471160/">
+      <i class="zoomlink mt-1 fab fa-linkedin-in"></i>
+    </a>
+  </div>
+  
+  <div style="height:45px; width:45px;">
+    <a href="https://github.com/divyam25">
+      <i class="zoomlink mt-1 fab fa-github-alt"></i>
+    </a>
+  </div>
+  
+  <div style="height:45px; width:45px;">
+    <a href="https://twitter.com/DivyamSrivast19">
+      <i class="zoomlink mt-1 fab fa-twitter"></i>
+    </a>
+  </div>
+  
+  <div style="height:45px; width:45px;">
+    <a href="https://www.facebook.com/divyam.srivastava.1257">
+      <i class="zoomlink mt-1 fab fa-facebook-f"></i>
+    </a>
+  </div>
+  
+  <div style="height:45px; width:45px;">
+    <a href="mailto:u17ec083@eced.svnit.ac.in">
+      <i class="zoomlink mt-1 far fa-envelope"></i>
+    </a>
+  </div>
+  
+  <div style="height:45px; width:45px;">
+    <a href="https://drive.google.com/open?id=13l1AKGWXYIaNFasFJLNZpY6ytbef4Cls">
+      <i class="zoomlink mt-1 far fa-file"></i>
+    </a>
+  </div>
+  
+</div>
 
-                <div class="4u 12u$(mobile)">
-                   
-                  <article class="item">
-                    <a href="https://github.com/divyam25/Hello-Pytorch" class="image fit"><img src="img/pyt.jpg" alt="" /></a>
-                    <header>
-                      <h3>PyTorch Tutorial <br/> (A tutorial on Tensor Operations for common good)</h3>
-                    </header>
-                  </article>
-                  
-                </div>
-				
-				<div class="4u 12u$(mobile)">
-                   
-                  <article class="item">
-                    <a href="https://github.com/divyam25/Image-Classifier-ML" class="image fit"><img src="img/image_classification.png" alt="" /></a>
-                    <header>
-                      <h3>CIFAR10 Image Classification <br/> (Image classification using ML/DL)</h3>
-                    </header>
-                  </article>
-                  
-                </div>
-				
-				<div class="4u 12u$(mobile)">
-                   
-                  <article class="item">
-                    <a href="https://github.com/divyam25/Supervised-Learning" class="image fit"><img src="img/ml%20starter.png" alt="" /></a>
-                    <header>
-                      <h3>Supervised Learning <br/> (Developed Regression algorithms from scratch)</h3>
-                    </header>
-                  </article>
-                  
-                </div>
-              </div>
+        <footer class="mb-4">
+  <span class="markdownify">&copy;  DivineGeek</span>
+  <span >
+    |
+    Made with &hearts;
+	|
+    Powered by <a href="https:\\gohugo.io">Hugo</a>
+  </span>
+</footer>
+
+      </div>
+    </div>
+  </div>
+  <div class="col-md-7 pt-2 mt-3">
+    
+    <h2 class="accordion  active ">
+      
+      <span onclick="expandAccordion(this)" style="cursor: pointer;">
+        <i class="fas fa-user"></i>
+        About Me</span>
+    </h2>
+    <div
+      class="panel overflow-hidden"
+      
+    >
+      <p class="markdownify">
+  I got acquainted with AI/ML stuff in my freshman year and ever since December of 2017, I am undertaking various projects on Learning algorithms, Computer Vision, &amp; NLP. So Far I have my experience with many data science libraries and have quite a good grip on frameworks like Keras and PyTorch.<!-- raw HTML omitted --> My research goals are now shifted towards attention-based scene understanding. Currently, we are witnessing a transition from traditional RNNs that are based on immediate one-directional attention, to transformers (with global attention mechanisms). Such attention-based models can open interesting avenues related to understanding how the human brain uses past experiences to model
+its current perception and selective focus abilities.
+</p>
+
+    </div>
+    
+    <h2 class="accordion ">
+      
+      <span onclick="expandAccordion(this)" style="cursor: pointer;">
+        <i class="fas fa-briefcase"></i>
+        Experiences</span>
+    </h2>
+    <div
+      class="panel overflow-hidden"
+      
+    >
+      
+<dl>
+  <dt class="mb-0">
+    <b>**Machine Learning Intern**</b>
+  </dt>
+  <dd class="mb-0 ml-3">
+    <span class="markdownify">May 2019 - July 2019</span>
+    &middot;
+    
+    Niramai Health Analytix Pvt. Ltd. (Bangalore,India)
+    
+  </dd>
+  <dd class="mb-0 ml-4 markdownify"><ul>
+<li>Paper accepted at San Antonio Breast Cancer Symposium(SABCS)&lsquo;19</li>
+<li>Mammographic Assessment for cancer prediction provides inconclusive results for Dense Breasts, adding an unnecessary exposure to radiation</li>
+<li>Applied SOTA Deep Learning Techniques on thermographic breast images for density estimation (based on BIRADS category) as a pre-mammo process</li>
+<li>Optimized existing models by leveraging transfer learning techniques and custom optimizers with differential learning rates across all layers for stable training</li>
+<li>Analysed the effects of various views (per subject) as input on the final estimation</li>
+<li>Implemented a cascaded network for multi-view multi-input analysis as well</li>
+<li>Achieved a 90/60 specificity/ sensitivity ratio for dense breasts using ensemble of all proposed techniques.</li>
+</ul></dd>
+</dl>
 
 
-						</div>
-					</section>
+    </div>
+    
+    <h2 class="accordion ">
+      
+      <span onclick="expandAccordion(this)" style="cursor: pointer;">
+        <i class="fas fa-graduation-cap"></i>
+        Education</span>
+    </h2>
+    <div
+      class="panel overflow-hidden"
+      
+    >
+      
+<dl>
+  <dt>B.Tech in Electronics and Communication Engineering</dt>
+  <dd class="mb-0 ml-3">2017 - 2021 &middot; Sardar Vallabhbhai National Institute of Technology, Surat</dd>
+  
+  <dd class="mb-0 ml-4">
+    GPA(%):
+    8.60
+  </dd>
+</dl>
 
-				
-					<section id="about" class="three">
-						<div class="container">
+<dl>
+  <dt>Intermediate</dt>
+  <dd class="mb-0 ml-3">2016 &middot; Chanderbala Modi Academy</dd>
+  
+  <dd class="mb-0 ml-4">
+    GPA(%):
+    90.6
+  </dd>
+</dl>
 
-							<header>
-								<h2>About Me</h2>
-							</header>
+<dl>
+  <dt>Matriculation</dt>
+  <dd class="mb-0 ml-3">2014 &middot; Chanderbala Modi Academy</dd>
+  
+  <dd class="mb-0 ml-4">
+    GPA(%):
+    10.0
+  </dd>
+</dl>
 
-							<a href="#" class="image featured"><img  src="img/about.jpg" alt="" style = "border-radius : 50%;height : 300px;width:300px;float:left"></a>
-							
 
-							<p align = "right">So basically i am from Gujarat, born and brought up in a town named Ankleshwar. Ever since my childhood 
-							   computational sciences have always interested me. From coding small snippets for school assignment to 
-							   training Deep ConvNets, its been a long journey and I am quite greatful for all events that eventually 
-							   landed me into my current track. <br/> <br/><br/>
-							 
-							   You can find me lost in sci-fi novels,listening to music,heated up discussions or probably sleeping in my free time. :P 
-				               </p>
+    </div>
+    
+    <h2 class="accordion ">
+      
+      <span onclick="expandAccordion(this)" style="cursor: pointer;">
+        <i class="fas fa-book"></i>
+        Publications</span>
+    </h2>
+    <div
+      class="panel overflow-hidden"
+      
+    >
+      
 
-						</div>
-					</section>
 
-				
-					<section id="contact" class="four">
-						<div class="container">
+<h4 style="text-decoration: underline;">Symposiums</h4><p>2019.
+D. Srivastava, A. Ganesh, S. Kakileti, G. Manjunath.
 
-							<header>
-								<h2>Contact</h2>
-							</header>
 
-							<p style = "font-weight : 30">Impressed?! Wanna discuss some cool project ideas?? Feel free to contact me....</p>
+<a href="https://www.abstractsonline.com/pp8/#!/7946/presentation/647">
+  <em>A non-radiation based screening to detect dense breasts.</em>
+</a>
 
-							<form method="POST" action="https://formspree.io/divyam.divine32@gmail.com">
-								<div class="row">
-									<div class="6u 12u$(mobile)"><input type="text" name="name" placeholder="Name" /></div>
-									<div class="6u$ 12u$(mobile)"><input type="text" name="email" placeholder="Email" /></div>
-									<div class="12u$">
-										<textarea name="message" placeholder="Message"></textarea>
-									</div>
-									<div class="12u$">
-										<input type="submit" value="Send Message" />
-									</div>
-								</div>
-							</form>
 
-						</div>
-					</section>
+[San Antonio Breast Cancer Symposium, AACR].
+</p>
 
-			</div>
 
-		
-			<div id="footer">
 
-				
-					<ul class="copyright">
-						<li>&copy; DivineGeek</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li><li>Powered by <a href="https://gohugo.io/">Hugo</a></li>
-					</ul>
 
-			</div>
+    </div>
+    
+    <h2 class="accordion ">
+      
+      <span onclick="expandAccordion(this)" style="cursor: pointer;">
+        <i class="fas fa-project-diagram"></i>
+        Projects</span>
+    </h2>
+    <div
+      class="panel overflow-hidden"
+      
+    >
+      <dl>
+  
+  <dt>
+    <a href="#" style="font-variant: small-caps; ">Image Captioning</a>
+  </dt>
+  <dd class="mb-0 ml-3 markdownify">Exploring supervised techniques involving treating the problem as seq2seq task and thereby using Transformers to solve problem.</dd>
+  
+  <dt>
+    <a href="https://github.com/divyam25/IHACK-Project" style="font-variant: small-caps; ">iHack 2019 Project - IITB (Winner)</a>
+  </dt>
+  <dd class="mb-0 ml-3 markdownify">Web App and Android App with a feature for flagging bad comments on a live video stream. Comments are automatically analysed and flagged using a deep learning model designed from scratch.</dd>
+  
+  <dt>
+    <a href="https://github.com/divyam25/Oh-My-GAN" style="font-variant: small-caps; ">GAN paper Implementations</a>
+  </dt>
+  <dd class="mb-0 ml-3 markdownify">Implemented Traditional GAN, DCGAN, WGAN (Weight clipping), WGAN (Gradient Penalty) on MNIST, CelebA datasets.</dd>
+  
+  <dt>
+    <a href="https://github.com/divyam25/NLP_for_Noobs" style="font-variant: small-caps; ">Twitter Sentiment Analysis (Char level &#43; Word Level CNN)</a>
+  </dt>
+  <dd class="mb-0 ml-3 markdownify">Experimented with embedding layers and added 1-D Convolution layers on word vectors; networks inspired by AlexNet, ResNet. Best Accuracy ~ 83.5%</dd>
+  
+  <dt>
+    <a href="https://github.com/divyam25/HackDotslash2" style="font-variant: small-caps; ">Student Intervention System (ML &#43; j-Fuzzy) | DotSlash 2019</a>
+  </dt>
+  <dd class="mb-0 ml-3 markdownify">Used Machine Learning models coupled with a j-Fuzzy Logic model to predict a student’s end semester marks based on various socio-economic factors.</dd>
+  
+  <dt>
+    <a href="https://github.com/divyam25/DotSlash_Proj_2018" style="font-variant: small-caps; ">Speaker Recognition in Attendance | DotSlash 2018</a>
+  </dt>
+  <dd class="mb-0 ml-3 markdownify">Used Machine Learning API from Microsoft Azure Cloud ML services to create a speaker recognition pipeline for attendance system in colleges.</dd>
+  
+</dl>
 
-		
-			<script src="/js/jquery.min.js"></script>
-			<script src="/js/jquery.scrolly.min.js"></script>
-			<script src="/js/jquery.scrollzer.min.js"></script>
-			<script src="/js/skel.min.js"></script>
-			<script src="/js/util.js"></script>
-			
-			<script src="/js/main.js"></script>
+    </div>
+    
+    <h2 class="accordion ">
+      
+      <span onclick="expandAccordion(this)" style="cursor: pointer;">
+        <i class=""></i>
+        </span>
+    </h2>
+    <div
+      class="panel overflow-hidden"
+      
+    >
+      <script>
+  let skillPanel = document.querySelector("#skill-panel")
+    .previousElementSibling;
+  skillPanel.addEventListener("click", function() {
+    let skillBars = document.querySelectorAll("#skill-percent");
+    skillBars.forEach(elem => {
+      elem.style.width = elem.classList[0];
+    });
+  });
+</script>
 
-	</body>
+
+    </div>
+    
+    <h2 class="accordion ">
+      
+      <span onclick="expandAccordion(this)" style="cursor: pointer;">
+        <i class="fas fa-gamepad"></i>
+        Hobbies</span>
+    </h2>
+    <div
+      class="panel overflow-hidden"
+      
+    >
+      <ul class="pl-0">
+  
+  <li class="list-unstyled mb-2">Reading Novels</li>
+  
+  <li class="list-unstyled mb-2">Redditing</li>
+  
+  <li class="list-unstyled mb-2">Blogging</li>
+  
+</ul>
+
+    </div>
+    
+    <script src="/js/accordion.js"></script>
+  </div>
+</div>
+
+  </body>
 </html>
