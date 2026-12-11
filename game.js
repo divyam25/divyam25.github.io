@@ -108,6 +108,33 @@
   passed.innerHTML = '<p class="passed__title">Mission passed</p><p class="passed__sub">Respect +</p>';
   document.body.appendChild(passed);
 
+  // Cutscene-style subtitle.
+  var subtitle = document.createElement('p');
+  subtitle.className = 'subtitle';
+  subtitle.setAttribute('role', 'status');
+  document.body.appendChild(subtitle);
+  var subTimer = null, speaking = false;
+  function say(line, ms) {
+    subtitle.textContent = line;
+    speaking = true;
+    placeSubtitle();
+    subtitle.classList.add('is-on');
+    clearTimeout(subTimer);
+    subTimer = setTimeout(hush, ms);
+  }
+  function hush() {
+    clearTimeout(subTimer);
+    speaking = false;
+    subtitle.classList.remove('is-on');
+  }
+  // Keep the line just in front of the astronaut's visor as it bobs.
+  function placeSubtitle() {
+    var x = player.x + player.s * 0.62, y = player.y - player.s * 0.22;
+    subtitle.style.left = Math.round(x) + 'px';
+    subtitle.style.top = Math.round(y) + 'px';
+    subtitle.style.maxWidth = Math.max(140, W - x - 16) + 'px';
+  }
+
   var W = 0, H = 0, dpr = 1;
   function resize() {
     dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -158,7 +185,7 @@
     from = home;
     player.x = from.x; player.y = from.y; player.s = 26; player.rot = 0; player.ty = to.y;
     enemies = []; bullets = []; sparks = [];
-    stars = 6; kills = 0; spawnT = 0.6; fireT = 0; flash = 0;
+    stars = 6; kills = 0; spawnT = 1.0; fireT = 0; flash = 0;
     peek.classList.add('is-gone');
     layer.classList.add('is-on');
     setState('launch');
@@ -213,6 +240,7 @@
   }
 
   function startReturn() {
+    hush();
     wanted.classList.remove('is-on');
     document.body.classList.remove('is-gaming');
     from = { x: player.x, y: player.y };
@@ -289,7 +317,7 @@
       player.y = bez(from.y, cy, to.y, e);
       player.s = 26 + (66 - 26) * Math.min(1, t * 2);
       player.rot = Math.max(-0.6, Math.min(0.6, (player.x - px) * 0.02 + (player.y - py) * 0.01));
-      if (t >= 1) { kickWeather(); setState('kick'); }
+      if (t >= 1) { kickWeather(); say('Ah shit, here we go again.', 3200); setState('kick'); }
     } else if (state === 'kick') {
       player.rot = Math.sin(Math.min(1, stateT / 0.45) * Math.PI) * -0.7;
       if (stateT > 0.7) beginPlay();
@@ -309,6 +337,7 @@
         enemies.push({ x: W + 40, y: y, by: y, ph: Math.random() * 6, sp: 110 + stars * 18 + Math.random() * 50, s: 56 });
       }
       step(dt);
+      if (speaking && enemies.some(function (en) { return en.x < W - 30; })) hush();
       if (stars <= 0) {
         enemies.forEach(function (en) { en.flee = true; });
         goHome(true);
@@ -455,11 +484,13 @@
     ctx.globalAlpha = 1;
   }
 
+  function followSubtitle() { if (speaking) placeSubtitle(); }
+
   function loop(now) {
     if (state === 'idle') return;
     var dt = Math.min(0.05, (now - last) / 1000);
     last = now;
-    if (!document.hidden) { update(dt); draw(); }
+    if (!document.hidden) { update(dt); draw(); followSubtitle(); }
     raf = requestAnimationFrame(loop);
   }
 })();

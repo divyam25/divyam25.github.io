@@ -171,6 +171,18 @@ h1 {
   font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit;
 }
 .wx__where:focus-visible { outline-offset: 2px; }
+.wx__place {
+  display: inline-block;
+  animation: breathe 3.2s ease-in-out infinite;
+}
+.wx__where:hover .wx__place, .wx__where:focus-visible .wx__place {
+  animation-play-state: paused; color: var(--fg);
+  text-shadow: 0 0 10px rgba(var(--contour), .55);
+}
+@keyframes breathe {
+  0%, 100% { color: var(--muted); text-shadow: 0 0 0 rgba(var(--contour), 0); }
+  50% { color: var(--fg); text-shadow: 0 0 9px rgba(var(--contour), .55); }
+}
 .wx.is-swapping .wx__now, .wx.is-swapping .wx__spark, .wx.is-swapping .wx__axis, .wx.is-swapping .wx__cond { opacity: 0; }
 .wx__now, .wx__spark, .wx__axis, .wx__cond { transition: opacity .25s ease; }
 .wx__cond { letter-spacing: .04em; text-transform: none; color: var(--fg); opacity: .8; }
@@ -330,6 +342,16 @@ body.is-gaming .signoff { opacity: .14; transition: opacity .6s ease; pointer-ev
 }
 .game-hint__leave:hover { border-color: var(--muted); }
 
+.subtitle {
+  position: fixed; z-index: 60; left: 0; top: 0; margin: 0;
+  font-size: clamp(16px, 1.9vw, 20px); font-weight: 600; letter-spacing: -0.005em; line-height: 1.25;
+  color: #fff;
+  text-shadow: 0 0 2px #000, 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 0 2px 6px rgba(0,0,0,.6);
+  opacity: 0; transform: translate(-6px, -50%); pointer-events: none;
+  transition: opacity .45s ease, transform .45s ease;
+}
+.subtitle.is-on { opacity: 1; transform: translate(0, -50%); transition-duration: .2s; }
+
 .passed {
   position: fixed; inset: 0; z-index: 65; display: grid; place-content: center; text-align: center;
   pointer-events: none; opacity: 0;
@@ -404,6 +426,7 @@ body.is-gaming .signoff { opacity: .14; transition: opacity .6s ease; pointer-ev
 
 @media (prefers-reduced-motion: reduce) {
   .pulse::after, .traj .is-now button::after, .updated__dot::after { animation: none; display: none; }
+  .wx__place { animation: none; color: var(--fg); text-decoration: underline dotted; text-underline-offset: 3px; }
   .card { animation: none; }
   .card svg * { animation: none !important; }
   .reveal { opacity: 1; transform: none; transition: none; }
